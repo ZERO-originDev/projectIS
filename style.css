@@ -1,7 +1,7 @@
 body.home {
     background-image:
     linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), 
-    url('images/1.jpg');
+    url('Images/1.jpg');
     background-size: cover;    
     background-position: center;
     background-repeat: no-repeat;
@@ -330,7 +330,7 @@ section {
 
 body.page2 {
     background-image:
-    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('images/2.jpg');
+    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('Images/2.jpg');
     background-size: cover;    
     background-position: center;
     background-repeat: no-repeat;
@@ -647,13 +647,12 @@ body.page2 {
 
 
  body.page3 {
-    background-image: url('images/3.jpg');
     background-size: cover;    
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;   
     background-image:
-    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url(images/3.jpg);
+    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('Images/3.jpg');
  }
  
  .go-back-button {
@@ -686,7 +685,6 @@ body.page2 {
     transition: 0.3s;
 }
 
-/* QUICK SUMMARY */
 
 .summary-section {
     max-width: 1000px;
@@ -714,8 +712,6 @@ body.page2 {
     margin: auto;
 }
 
-
-/* STAY SAFE ONLINE */
 
 .reminders-section {
     max-width: 1000px;
@@ -760,8 +756,6 @@ body.page2 {
 }
 
 
-/* FINAL MESSAGE */
-
 .final-message {
     max-width: 1000px;
     margin: 40px auto;
@@ -787,9 +781,6 @@ body.page2 {
     max-width: 750px;
     margin: auto;
 }
-
-
-/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 768px) {
 
